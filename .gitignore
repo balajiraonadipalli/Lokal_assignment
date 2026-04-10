@@ -1,43 +1,80 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# dependencies
+# ─── Dependencies ────────────────────────────────────────────────────────────
 node_modules/
+.pnp
+.pnp.js
 
-# Expo
+# ─── Expo ────────────────────────────────────────────────────────────────────
 .expo/
 dist/
 web-build/
 expo-env.d.ts
 
-# Native
+# ─── EAS / Expo Build Outputs ────────────────────────────────────────────────
+*.apk
+*.aab
+*.ipa
+
+# ─── Native (generated) ──────────────────────────────────────────────────────
+/ios/
+/android/
 .kotlin/
 *.orig.*
+
+# ─── Native Signing / Credentials ────────────────────────────────────────────
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
+*.cer
+*.certSigningRequest
+google-services.json
+GoogleService-Info.plist
 
-# Metro
+# ─── Metro Bundler ───────────────────────────────────────────────────────────
 .metro-health-check*
 
-# debug
+# ─── Debug Logs ──────────────────────────────────────────────────────────────
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+*.log
 
-# macOS
-.DS_Store
-*.pem
-
-# local env files
+# ─── Environment Variables ───────────────────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.test
 .env*.local
 
-# typescript
+# ─── TypeScript ──────────────────────────────────────────────────────────────
 *.tsbuildinfo
 
-app-example
+# ─── Editor / IDE ────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
-# generated native folders
-/ios
-/android
+# ─── macOS ───────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+*.pem
+
+# ─── Windows ─────────────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ─── Misc ────────────────────────────────────────────────────────────────────
+app-example/
+coverage/
+.nyc_output/
